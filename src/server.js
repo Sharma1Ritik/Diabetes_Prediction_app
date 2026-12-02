@@ -219,10 +219,11 @@ const isMain =
 
 if (isMain) {
   const port = Number(process.env.PORT) || 3000;
+  const host = process.env.HOST || "0.0.0.0";
   const { server, store } = createAppServer();
-  server.listen(port, "127.0.0.1", () => {
+  server.listen(port, host, () => {
     console.log(
-      `Diabetes ML Studio running at http://127.0.0.1:${port} (active dataset: ${store.activeSummary?.datasetName}, best model: ${store.activeSummary?.bestModelName})`
+      `Diabetes ML Studio running at http://${host}:${port} (active dataset: ${store.activeSummary?.datasetName}, best model: ${store.activeSummary?.bestModelName})`
     );
   });
 }
