@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diabetes ML Studio — Classification &amp; Dataset Lab</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">ML</div>
+        <div>
+          <div class="brand-title">Diabetes ML Studio</div>
+          <div class="brand-subtitle">LR · KNN · Decision Tree · SVM</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Main Navigation">
+        <a href="#/overview" class="nav-link" data-page="overview">Overview</a>
+        <a href="#/insert-dataset" class="nav-link nav-accent" data-page="insert-dataset">+ Insert Dataset</a>
+        <a href="#/eda" class="nav-link" data-page="eda">EDA &amp; Explorer</a>
+        <a href="#/models" class="nav-link" data-page="models">Models &amp; Metrics</a>
+        <a href="#/predict" class="nav-link" data-page="predict">Predict</a>
+      </nav>
+
+      <div class="topbar-status" id="active-dataset-pill">
+        Loading dataset...
+      </div>
+    </header>
+
+    <div id="global-toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <main id="app-content" class="main-content">
+      <div class="loading-card">
+        <div class="spinner"></div>
+        <p>Initializing preprocessing pipeline and training classifiers...</p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>Diabetes Prediction Using Classification (MCA-273A Practical No. 11)</span>
+      <span>Academic &amp; educational ML workbench — not for clinical diagnosis.</span>
+    </footer>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

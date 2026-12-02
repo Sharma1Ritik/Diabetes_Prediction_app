@@ -1,0 +1,14 @@
+{
+  "name": "diabetes-ml-studio",
+  "version": "1.0.0",
+  "description": "AI/ML web application for Diabetes Classification (Logistic Regression, KNN, Decision Tree, SVM) with custom dataset insertion and live retraining.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node scripts/check.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
